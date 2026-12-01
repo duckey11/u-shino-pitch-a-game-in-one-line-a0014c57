@@ -9,7 +9,7 @@ Python 3.13 stdlib only. No network, no randomness, no files outside the repo.
 
 from pathlib import Path
 
-LINE = "In TIDELETTER, postwoman Mara delivers letters the sea wrote, until she opens the one saying she drowned yesterday."
+LINE = "In TIDELETTER, postwoman Mara delivers letters the sea wrote, until she opens the one warning she drowned yesterday."
 
 OUTPUT_DIR = Path("/output")
 OUTPUT_FILE = OUTPUT_DIR / "entry.txt"
